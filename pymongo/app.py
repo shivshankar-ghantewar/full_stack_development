@@ -35,7 +35,7 @@ if __name__=="__main__":
 
 
 # find many docs
-resultmany=collection.find({"name":"ganesh"})
+resultmany=collection.find({"name":"ganesh"},{"name":0,"_id":0})   # second dictionary is filter 1-true 0-false 
 for name in resultmany:
     print(name)
 
