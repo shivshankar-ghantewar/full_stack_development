@@ -1,7 +1,4 @@
-# find many docs
-resultmany=collection.find({"name":"ganesh"},{"name":0,"_id":0})   # second dictionary is filter 1-true 0-false 
-resultcount=collection.count_documents({"name":"ganesh"},{"name":0,"_id":0})   # second dictionary is filter 1-true 0-false 
-print(resultcount)
-print(resultmany.count_documents())
-for name in resultmany:
-    print(name)
+# update document
+# collection.update_one({"name":"gaurav"},{'$set':{"fees":50000}})  # update many
+# m_count=collection.update_many({"name":"ganesh"},{'$set':{"course":"data science"}})  # update first one
+# print(m_count.modified_count)   # count modified values
