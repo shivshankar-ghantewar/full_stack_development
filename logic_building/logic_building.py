@@ -33,3 +33,11 @@ a=a-b
 print("swapped a=",a)
 print("swapped b=",b)
 
+#  Count the digits of this number 768547
+num1=768547
+count=0
+while num1>0:
+    num1 //= 10   
+    count+=1
+print(count)    
+
