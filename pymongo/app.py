@@ -7,5 +7,36 @@ if __name__=="__main__":
     print(client)
     db=client['seconddb']
     collection=db['mysecondcollection']
-    student1={'name':"pravin",'marks':50}
-    collection.insert_one(student1)
+    # student1={'name':"pravin",'marks':50}
+    # collection.insert_one(student1)
+
+    # fortunecloud=[
+    #     {"name":"gaurav","course":"python","fees":35000},
+    #     {"name":"gautam","course":"java","fees":30000},
+    #     {"name":"ganesh","course":"python","fees":35000},
+    #     {"name":"shailesh","course":"react","fees":45000},
+    # ]
+
+# # custom id 
+#     fortunecloud=[
+#         {"_id":1,"name":"gaurav","course":"python","fees":35000},
+#         {"_id":2,"name":"gautam","course":"java","fees":30000},
+#         {"_id":3,"name":"ganesh","course":"python","fees":35000},
+#         {"_id":4,"name":"shailesh","course":"react","fees":45000},
+#     ]
+
+#     collection.insert_many(fortunecloud)
+
+
+
+# # find a document 
+# resultone=collection.find_one({"name":"shailesh"})
+# print(resultone)
+
+
+# find many docs
+resultmany=collection.find({"name":"ganesh"})
+for name in resultmany:
+    print(name)
+
+
