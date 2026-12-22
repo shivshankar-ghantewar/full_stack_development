@@ -42,10 +42,28 @@ print(alldatabases)
 # resultone=collection.find_one({"name":"shailesh"})
 # print(resultone)
 
+# # count of items
+# resultone=collection.count_documents({"name":"shailesh"})
+# print(resultone)
+
+
+# # find many docs
+# resultmany=collection.find({"course":"python"},{"_id":0}).limit(2)   # second dictionary is filter 1-true 0-false  
+# for name in resultmany:
+#     print(name)
+
+
+
+# update document
+collection.update_one({"name":"gaurav"},{'$set':{"fees":50000}})  # update many
+m_count=collection.update_many({"name":"ganesh"},{'$set':{"course":"data science"}})  # update first one
+print(m_count.modified_count)   # count modified values
 
 # find many docs
-resultmany=collection.find({"name":"ganesh"},{"name":0,"_id":0})   # second dictionary is filter 1-true 0-false 
+resultmany=collection.find({"name":"ganesh"},{"_id":0}).limit(4)   # second dictionary is filter 1-true 0-false  
 for name in resultmany:
     print(name)
+
+
 
 
