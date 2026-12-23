@@ -77,15 +77,6 @@ second_index=len(newlist)-3
 second_largest=newlist[second_index]   
 print(second_largest)   
 
-    
-
-
-
-
-
-
-
-
 
 
 
