@@ -51,6 +51,41 @@ while num2>0:
     num2//=10
 print(rev)
 
+#  Print the sum of digits of numbers 5874979
+num3=5874979
+sum=0
+while num3>0:
+    rem=num3%10
+    sum=sum+rem
+    num3//=10
+print(sum)
+
+
+# find the second largest unique element  in list
+numbers=[12,45,23,67,45,89,67,34]
+newlist=[]
+for i in numbers:
+    if i not in newlist:
+        newlist.append(i)
+
+max=newlist[0]
+for item in newlist:
+    if item > max:
+        max=item
+
+second_index=len(newlist)-3
+second_largest=newlist[second_index]   
+print(second_largest)   
+
+    
+
+
+
+
+
+
+
+
 
 
 
