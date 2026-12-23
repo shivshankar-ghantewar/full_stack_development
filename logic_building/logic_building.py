@@ -77,6 +77,98 @@ second_index=len(newlist)-3
 second_largest=newlist[second_index]   
 print(second_largest)   
 
+# check the largest number three numbers
+a=int(input("enter first number: "))
+b=int(input("enter second number: "))
+c=int(input("enter third number: "))
+
+if a>b and a>c:
+    print("a is greater",a)
+elif b>a and b>c:
+    print("b is greater",b)
+else:
+    print("c is greater",c)    
+
+# fibonacci series
+a=0
+b=1
+for i in range(1,10):
+ c=a+b
+ print(a)
+ a=b
+ b=c
+
+
+#  Print 1 to 100 Odd Numbers.
+for i in range(1,101):
+    if i%2==0:
+        print(i)
+    
+# Check whether the given character is uppercase or lowercase.
+char=input("enter a character: ")
+code=ord(char)    # convert alphabet to numeric
+if(code>=97 and code<=122):
+    print("this is lowercase")
+elif(code>=65 and code<=90):
+    print("this is uppercase")
+else:
+    print("enter valid character")    
+
+#  Check whether the given character is alphabet, digit or special symbol.
+char=input("enter a character: ")
+code=ord(char)    # convert alphabet to numeric
+if(code>=97 and code<=122 or code>=65 and code<=90 ):
+    print("this is alphabet")
+elif(code>=48 and code<=57):
+    print("this is number")
+else:
+    print("this is character")  
+
+
+
+# Check Season Monsoon, Summer, Winter using switch Case 
+value=int(input("enter 1, 2 or 3 : "))
+
+match value:
+    case 1:
+        print("monsoon")
+    case 2:
+        print("summer")
+    case 3:
+        print("winter") 
+    case _:
+        print("invalid number")    
+
+
+# To Print Solid Square Pattern 
+for i in range(1,6):
+    for j in range(1,6):
+        print("*",end="")
+    print()
+
+
+# Problem Statement: To Print Solid Square Pattern
+# 123 
+# 123 
+# 123 
+
+for i in range(1,4):
+    for j in range(1,4):
+        print(j,end="")
+    print()    
+
+#Problem Statement: To Print Solid Square Pattern 
+# 13579 
+# 13579 
+# 13579 
+# 13579 
+
+for i in range(1,5):
+    for j in range(1,10):
+        if j%2!=0:
+            print(j,end="")
+    print()        
+            
 
 
 
