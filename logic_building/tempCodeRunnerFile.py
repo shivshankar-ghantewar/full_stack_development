@@ -1,5 +1,6 @@
-for i in range(1,5):
-    for j in range(1,10):
-        if j%2!=0:
-            print(j,end="")
-    print()  
+# append() and extend()
+s=[10,20,30,40]
+s.append([50,60,70,80])
+s.extend([90,100])
+
+print(s)

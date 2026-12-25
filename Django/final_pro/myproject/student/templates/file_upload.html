@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    {% include 'nav.html' %}
+    <center>
+    <h2>Document upload form</h2>
+    <form action="file_save" method="post" enctype="multipart/form-data"> 
+        {% csrf_token %}
+        <input type="email" name="email" placeholder="Enter your email"> <br><br>
+        <input type="file" name="photo" placeholder="Enter your photo"> <br><br>
+        <button type="submit">submit</button>
+
+    </form>
+    </center>
+</body>
+</html>

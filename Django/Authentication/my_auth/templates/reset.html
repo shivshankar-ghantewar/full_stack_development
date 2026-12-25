@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <form action="reset_pass" method="post">
+            {% csrf_token %}
+            <input type="text" name="username" placeholder="'enter your email"> <br> <br>
+            <input type="password" name="old_password" placeholder="enter your old  password"> <br> <br>
+            <input type="password" name="new_password" placeholder="enter your new password"> <br> <br>
+            <button type="submit">reset</button>
+        </form>
+    </center>
+</body>
+</html>
