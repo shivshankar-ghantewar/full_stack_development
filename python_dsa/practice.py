@@ -103,13 +103,13 @@ def reverselinkedlist(head):
 
     while curr != None:
 
-        nextnode = curr.next
+        nextnode = curr.next #10 ke next node ka reference save kar liya.
 
-        curr.next = prev
+        curr.next = prev  # Ab 10 ka next None ho jayega.
 
-        prev = curr
+        prev = curr  # Ab prev 10 ko point karega.
 
-        curr = nextnode
+        curr = nextnode # Ab curr 20 par aa jayega.
 
     return prev
 
