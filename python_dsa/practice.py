@@ -96,14 +96,24 @@ def printlinkedlist(head):
 
 # reverse a linkedlist
 
-curr=head
-original_head=head
+def reverselinkedlist(head):
 
-while curr.next.next!=None:
-    curr.next.next=head
-    curr.next=None
-    if original_head==head:
-        break
-curr=curr.next    
+    prev = None
+    curr = head
+
+    while curr != None:
+
+        nextnode = curr.next
+
+        curr.next = prev
+
+        prev = curr
+
+        curr = nextnode
+
+    return prev
+
+
+head = reverselinkedlist(head)  
 
 printlinkedlist(head)
