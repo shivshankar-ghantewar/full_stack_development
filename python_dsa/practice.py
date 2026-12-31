@@ -109,7 +109,7 @@ def reverselinkedlist(head):
 
         prev = curr  # Ab prev 10 ko point karega.
 
-        curr = nextnode # Ab curr 20 par aa jayega.
+        curr = nextnode # Ab curr 20 par aa jayega
 
     return prev
 
